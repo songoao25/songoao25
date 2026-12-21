@@ -4,9 +4,11 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Total stars](https://img.shields.io/badge/total%20stars-140-yellow.svg)](https://github.com/songoao25?tab=repositories)
+[![Total downloads](https://img.shields.io/badge/total%20downloads-181%2C060-brightgreen.svg)](https://github.com/songoao25?tab=repositories)
 [![Total forks](https://img.shields.io/badge/total%20forks-25-blue.svg)](https://github.com/songoao25?tab=repositories)
 [![Public repositories](https://img.shields.io/badge/public%20repositories-51-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
 [![Website](https://img.shields.io/badge/website-songsong.win-black.svg)](https://songsong.win)
+[![Bilingual](https://img.shields.io/badge/Languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg)](README.zh-CN.md)
 
 Law student and indie developer, working where law meets AI software. I build
 products, agent tools, and open-source skills — and use them myself every day.
@@ -17,13 +19,21 @@ products, agent tools, and open-source skills — and use them myself every day.
 |---|---:|
 | **Total stars across all my public repositories** | **140** |
 | **Total forks across all my public repositories** | **25** |
+| **Total downloads across all my projects (all channels)** | **181,060** |
 | Public repositories | 51 |
 | Original (non-fork) public projects | 21 — 135 stars, 25 forks |
 
-<sub>Totals verified against the GitHub API on 2026-12-21. The remaining
-5 stars sit on forks of other people's projects, so the headline number
-counts everything under my name, while the original-project line shows what
-my own work earned.</sub>
+<sub>Totals verified on 2026-12-21. The remaining 5 stars sit on forks of
+other people's projects, so the headline number counts everything under my
+name, while the original-project line shows what my own work earned.
+Total downloads = 180,945 npm downloads across my three published packages
+(dsh-bottom-info-bar 152,571 | dsh-chatgpt-sub 27,762 |
+@songoao25/dsh-pstack 612; official npm downloads API, data through
+2026-12-19) + 115 GitHub release-asset downloads across my 21 original
+(non-fork) public repositories = 181,060. Excluded, because no public
+count exists or they are not downloads of my own work: forks and their
+releases, git clones, direct website downloads, the Gitee mirror (no
+download counts exposed), and CDN hits.</sub>
 
 ## Selected work
 
