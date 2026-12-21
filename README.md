@@ -1,15 +1,59 @@
 # Eason Li
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/songoao25/songoao25)](https://github.com/songoao25/songoao25/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/songoao25/songoao25)](https://github.com/songoao25/songoao25/forks)
-[![Last commit](https://img.shields.io/github/last-commit/songoao25/songoao25)](https://github.com/songoao25/songoao25/commits)
-[![Issues](https://img.shields.io/github/issues/songoao25/songoao25)](https://github.com/songoao25/songoao25/issues)
-
 **English** | [简体中文](README.zh-CN.md)
 
-法学本科生，独立开发者。Law student and indie developer.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![Total stars](https://img.shields.io/badge/total%20stars-140-yellow.svg)](https://github.com/songoao25?tab=repositories)
+[![Total forks](https://img.shields.io/badge/total%20forks-25-blue.svg)](https://github.com/songoao25?tab=repositories)
+[![Public repositories](https://img.shields.io/badge/public%20repositories-51-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
+[![Website](https://img.shields.io/badge/website-songsong.win-black.svg)](https://songsong.win)
 
-作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可证。
+Law student and indie developer, working where law meets AI software. I build
+products, agent tools, and open-source skills — and use them myself every day.
 
-All of my open-source projects are licensed under [MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc).
+## At a glance
+
+| | |
+|---|---:|
+| **Total stars across all my public repositories** | **140** |
+| **Total forks across all my public repositories** | **25** |
+| Public repositories | 51 |
+| Original (non-fork) public projects | 21 — 135 stars, 25 forks |
+
+<sub>Totals verified against the GitHub API on 2026-12-21. The remaining
+5 stars sit on forks of other people's projects, so the headline number
+counts everything under my name, while the original-project line shows what
+my own work earned.</sub>
+
+## Selected work
+
+### Agent tools
+
+- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — DeepSeek Harness plugin that replaces the stats row under the composer with provider and model, balance or subscription quota, peak/off-peak pricing, and session spend. ★ 67 · forks 9
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — bind a ChatGPT account through official OAuth and chat with ChatGPT models inside DeepSeek Harness on a Plus/Pro subscription. ★ 59 · forks 15
+- **[songstack](https://github.com/songoao25/songstack)** — my stack of agent skills for development and agent workflows, including IntentLoop (Restate → Grill → Plan → Execute → Audit → Deliver) and a document skill built around fixed templates instead of format roulette. Standard `SKILL.md` format, adapted for every mainstream agent.
+- **[apple-motion](https://github.com/songoao25/apple-motion)** — Apple's iOS 27 / macOS 27 motion system ported 1:1: three springs, four easing curves, ready-to-use code for web, Android, Windows, Flutter, and React Native, plus a Skill so any agent can use it.
+
+### Law × AI
+
+- **[cn-law-verify](https://github.com/songoao25/cn-law-verify)** — Chinese law citation verification MCP server and Skill: look up, quote verbatim, and re-check every citation against official sources. ★ 2
+- **[resume-skill](https://github.com/songoao25/resume-skill)** — universal bilingual (Chinese/English) resume skill for every industry, major, career stage, and situation.
+- **[document-skill](https://github.com/songoao25/document-skill)** — agent skill for documents that survive delivery: coursework, essays, group work, reports, legal documents, print packs. Word + PDF pairs, page-by-page audit.
+
+### Products
+
+- **Niannian** ([releases](https://github.com/songoao25/niannian-releases)) — roleplay creation tool with long-term memory and multi-device sync.
+- **Wenyin** ([downloads](https://github.com/songoao25/wenyin-downloads)) — macOS app for detecting, reviewing, and redacting sensitive information in documents, entirely on-device.
+- **[gitgit](https://github.com/songoao25/gitgit)** — swipe through GitHub like a short-video feed, one repository per screen.
+- **[one-word-photo](https://github.com/songoao25/one-word-photo)** — one-word photo Agent Skill: a giant neon word over an everyday photo, in any language.
+
+## License
+
+All of my open-source projects are licensed under
+[MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc) — MIT-style
+terms for everyone except Anthropic, PBC.
+
+## Contact
+
+- Website: [songsong.win](https://songsong.win)
+- Email: eason@songsong.win
