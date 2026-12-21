@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Refresh profile daily: totals, per-project numbers, auto-discovered new projects.
+"""Refresh profile daily: totals and per-project numbers for main projects only.
 
 - Totals: stars/forks/repos across all public repos; downloads = npm + GitHub releases.
-- Curated projects keep hand-written bilingual one-liners; their star/download
-  numbers are refreshed in place.
-- Any new original (non-fork) public repo is auto-discovered and appended under
-  "More projects" with its GitHub description and live numbers. No manual edit.
+- Only the curated main projects below are listed, with hand-written bilingual
+  one-liners; their star/download numbers are refreshed in place. Other repos
+  (node configs, backups, release mirrors, small utilities) never auto-join;
+  a repo is listed only when it is added to CURATED as a main project.
 - Any API failure aborts the whole run; partial stats are never written.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
@@ -58,10 +58,12 @@ CURATED = [
     ]),
 ]
 CURATED_REPOS = {p[0] for _, _, ps in CURATED for p in ps}
+# Node/proxy-type repos are never shown on the profile and are excluded from
+# the totals as well. Add any future repo of that kind here.
+EXCLUDED_REPOS = {"xray-nodes", "xray-nodes-pxxl", "shadowrocket"}
 # npm package that belongs to a repo (same name unless listed here)
 NPM_FOR_REPO = {"dsh-bottom-info-bar": "dsh-bottom-info-bar",
-                "dsh-chatgpt-sub": "dsh-chatgpt-sub",
-                "dsh-pstack": "@songoao25/dsh-pstack"}
+                "dsh-chatgpt-sub": "dsh-chatgpt-sub"}
 
 
 def get(url, token=None):
@@ -144,17 +146,7 @@ def projects_section(lang, repos_by_name, downloads_by_repo):
             desc = desc_en if lang == "en" else desc_zh
             lines.append(f"- [{name}]({repo['html_url']}){numbers(repo, downloads_by_repo.get(repo_name, 0))} — {desc}")
         lines.append("")
-    # Auto-discovery: every other original public repo joins automatically.
-    extra = [r for r in repos_by_name.values()
-             if not r["fork"] and r["name"] not in CURATED_REPOS and r["name"] != USER]
-    extra.sort(key=lambda r: (-r["stargazers_count"], -downloads_by_repo.get(r["name"], 0), r["name"]))
-    if extra:
-        lines += [f"### {'More projects' if lang == 'en' else '更多项目'}", ""]
-        for repo in extra:
-            desc = (repo.get("description") or "").strip()
-            suffix = f" — {desc}" if desc else ""
-            lines.append(f"- [{repo['name']}]({repo['html_url']}){numbers(repo, downloads_by_repo.get(repo['name'], 0))}{suffix}")
-        lines.append("")
+    # Main projects only: nothing else is listed, however new it is.
     return "\n".join(lines).rstrip()
 
 
@@ -180,7 +172,7 @@ def patch(path, stats, date, section):
 
 def main():
     token = os.environ.get("GITHUB_TOKEN")
-    repos = all_repos(token)
+    repos = [r for r in all_repos(token) if r["name"] not in EXCLUDED_REPOS]
     if not repos:
         raise RuntimeError("no repositories returned; refusing to overwrite stats")
     repos_by_name = {r["name"]: r for r in repos}
@@ -199,9 +191,7 @@ def main():
     patch(ROOT / "README.md", stats, date, projects_section("en", repos_by_name, downloads_by_repo))
     patch(ROOT / "README.zh-CN.md", stats, date, projects_section("zh", repos_by_name, downloads_by_repo))
     print(json.dumps({**stats, "npm_packages": sorted(npm_by_pkg), "date": date,
-                      "auto_discovered": sorted(r["name"] for r in repos
-                                                if not r["fork"] and r["name"] not in CURATED_REPOS
-                                                and r["name"] != USER)},
+                      "listed_main_projects": sorted(CURATED_REPOS)},
                      ensure_ascii=False))
 
 
