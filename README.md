@@ -2,39 +2,44 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![Total stars](https://img.shields.io/badge/total%20stars-140-yellow.svg)](https://github.com/songoao25?tab=repositories)
-[![Total downloads](https://img.shields.io/badge/total%20downloads-181%2C060-brightgreen.svg)](https://github.com/songoao25?tab=repositories)
-[![Total forks](https://img.shields.io/badge/total%20forks-25-blue.svg)](https://github.com/songoao25?tab=repositories)
-[![Public repositories](https://img.shields.io/badge/public%20repositories-50-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Website](https://img.shields.io/badge/website-songsong.win-black.svg)](https://songsong.win)
+Hi, I'm Eason — a law student in Nanchang, China, on my way to becoming a lawyer. I spend a lot of time with AI tools, and whenever I hit a problem that no existing tool solves, I end up building one myself. Some of those tools are now used by people I will never meet, which still surprises me a little.
 
-Law student and indie developer. I ship agent tools, law × AI infrastructure and consumer products end to end — design, code, release, operations.
-
-<sub>Updated 2026-12-21</sub>
+<!-- stats:start -->
+So far that adds up to **140 stars**, **25 forks** and **181,060 downloads** across my open-source work. <sub>Updated 2026-12-21</sub>
+<!-- stats:end -->
 
 ## Selected work
 
 <!-- projects:start -->
-### Agent tools
+### Tools other developers use
 
-- [dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar) (★ 67 · ⑂ 9 · ⬇ 152,571) — DSH plugin: model, balance/quota, peak pricing and session spend under the composer.
-- [dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub) (★ 59 · ⑂ 15 · ⬇ 27,762) — ChatGPT Plus/Pro subscription inside DSH via official OAuth, multi-account.
-- [songstack](https://github.com/songoao25/songstack) — My agent-skill stack — IntentLoop and document-skill, adapted for every mainstream agent.
-- [apple-motion](https://github.com/songoao25/apple-motion) — Apple's iOS/macOS motion system ported 1:1: three springs, code for web/Android/Windows/Flutter/RN, plus a skill.
+- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — I could never tell what an AI coding session was costing me, so I put the model, balance, peak pricing and session spend right under the input box. It never shows a made-up number: if it can't check, it says so. `67 stars · 9 forks · 152,571 downloads`
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — I was paying for ChatGPT Plus but could only use it on the official site. This brings the subscription into DeepSeek Harness through OpenAI's official sign-in, with several accounts kept separate. `59 stars · 15 forks · 27,762 downloads`
+- **[songstack](https://github.com/songoao25/songstack)** — My own collection of agent skills, built from problems I kept hitting: IntentLoop keeps an agent faithful to what you actually asked, document-skill stops documents from coming out different every time.
+- **[apple-motion](https://github.com/songoao25/apple-motion)** — Apple's iOS/macOS motion, ported 1:1 as three springs you can drop into web, Android, Windows, Flutter or React Native, plus a skill so agents use it properly.
 
 ### Law × AI
 
-- [cn-law-verify](https://github.com/songoao25/cn-law-verify) (★ 2) — MCP server + skill verifying Chinese law citations verbatim against official sources.
-- [document-skill](https://github.com/songoao25/document-skill) — Agent skill for documents that survive delivery: fixed templates, Word+PDF, page-by-page audit.
-- [resume-skill](https://github.com/songoao25/resume-skill) — Universal bilingual resume skill for every industry, major and career stage.
+- **[cn-law-verify](https://github.com/songoao25/cn-law-verify)** — AI models invent legal citations with total confidence. This checks every citation against the official text before it reaches you — 892 regulations, 46,185 articles, kept in sync as the law changes. `2 stars`
+- **[document-skill](https://github.com/songoao25/document-skill)** — Ask an agent for the same document twice and you get two different layouts. Fixed templates, Word and PDF together, and a page-by-page check before delivery.
+- **[resume-skill](https://github.com/songoao25/resume-skill)** — A bilingual resume skill for any industry or major, written after I had to figure out resumes from scratch myself.
 
-### Products
+### Products I run
 
-- [Niannian](https://github.com/songoao25/niannian-releases) — AI roleplay creation tool with long-term memory and multi-device sync — nian.songsong.win.
-- [Wenyin](https://github.com/songoao25/wenyin-downloads) (★ 1 · ⬇ 51) — On-device sensitive-information redaction before sharing documents with AI (macOS/Android).
-- [gitgit](https://github.com/songoao25/gitgit) — Swipe through GitHub like a short-video feed, one repo per screen — gitgit.songsong.win.
-- [one-word-photo](https://github.com/songoao25/one-word-photo) — One-word photo skill: a giant word over an everyday photo, in any language.
+- **[Niannian](https://github.com/songoao25/niannian-releases)** — An AI roleplay writing tool that actually remembers: long-term memory, phone and desktop in sync, old conversations imported and turned into memory. Live at [nian.songsong.win](https://nian.songsong.win), with paying members.
+- **[Wenyin](https://github.com/songoao25/wenyin-downloads)** — Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI. `1 star · 51 downloads`
+- **[gitgit](https://github.com/songoao25/gitgit)** — Browsing GitHub felt like homework, so I made it swipeable: one repository per screen, like a short-video feed. Live at [gitgit.songsong.win](https://gitgit.songsong.win).
+- **[one-word-photo](https://github.com/songoao25/one-word-photo)** — One giant word over an everyday photo, and suddenly it means something. A small skill, in any language.
 <!-- projects:end -->
 
-All my open-source projects use [MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc). Contact: [songsong.win](https://songsong.win) · eason@songsong.win
+## Background
+
+- **Law, Jiangxi Normal University** (2024–2028) — civil, criminal, administrative, commercial, IP and private international law.
+- **Legal intern, Jiangxi Qiuzheng Wode Law Firm** (summer 2026) — civil, criminal and administrative cases: research, drafting, contract review, client communication. Rated excellent at the end of the internship.
+- I work in Chinese and read legal and technical English. Most of what I build starts as a legal problem and ends as software.
+
+## Elsewhere
+
+[songsong.win](https://songsong.win) · eason@songsong.win
+
+<sub>All my open-source projects use [MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc).</sub>
