@@ -4,9 +4,11 @@
 
 [![许可证: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Star 总数](https://img.shields.io/badge/total%20stars-140-yellow.svg)](https://github.com/songoao25?tab=repositories)
+[![下载总量](https://img.shields.io/badge/total%20downloads-181%2C060-brightgreen.svg)](https://github.com/songoao25?tab=repositories)
 [![Fork 总数](https://img.shields.io/badge/total%20forks-25-blue.svg)](https://github.com/songoao25?tab=repositories)
 [![公开仓库](https://img.shields.io/badge/public%20repositories-51-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
 [![网站](https://img.shields.io/badge/website-songsong.win-black.svg)](https://songsong.win)
+[![Bilingual](https://img.shields.io/badge/Languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg)](README.md)
 
 法学本科生，独立开发者，在法学与 AI 软件的交叉处做东西。做产品、Agent
 工具和开源 skill，自己每天都在用。
@@ -17,11 +19,17 @@
 |---|---:|
 | **名下全部公开仓库 star 总数** | **140** |
 | **名下全部公开仓库 fork 总数** | **25** |
+| **全部项目全网下载总量** | **181,060** |
 | 公开仓库 | 51 |
 | 自有原创公开项目（非 fork） | 21 个 — 135 star、25 fork |
 
-<sub>总数于 2026-12-21 用 GitHub API 实查。其余 5 个 star 在 fork 的他人
-项目上：总数算名下全部，原创项目一行单列自己作品挣到的。</sub>
+<sub>总数于 2026-12-21 实查。其余 5 个 star 在 fork 的他人项目上：
+总数算名下全部，原创项目一行单列自己作品挣到的。下载总量口径：
+npm 三个已发布包累计 180,945（dsh-bottom-info-bar 152,571 |
+dsh-chatgpt-sub 27,762 | @songoao25/dsh-pstack 612；npm 官方
+downloads API，数据截至 2026-12-19）+ 自有原创（非 fork）21 个公开仓
+GitHub Release 资产下载 115 = 181,060。不计：fork 及其 release、
+git clone、官网直链下载、Gitee 镜像（不公开下载计数）、CDN 命中。</sub>
 
 ## 代表作品
 
