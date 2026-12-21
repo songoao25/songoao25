@@ -5,7 +5,7 @@
 [![Star 总数](https://img.shields.io/badge/total%20stars-140-yellow.svg)](https://github.com/songoao25?tab=repositories)
 [![下载总量](https://img.shields.io/badge/total%20downloads-181%2C060-brightgreen.svg)](https://github.com/songoao25?tab=repositories)
 [![Fork 总数](https://img.shields.io/badge/total%20forks-25-blue.svg)](https://github.com/songoao25?tab=repositories)
-[![公开仓库](https://img.shields.io/badge/public%20repositories-52-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
+[![公开仓库](https://img.shields.io/badge/public%20repositories-50-lightgrey.svg)](https://github.com/songoao25?tab=repositories)
 [![许可证: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![网站](https://img.shields.io/badge/website-songsong.win-black.svg)](https://songsong.win)
 
@@ -35,18 +35,6 @@
 - [文隐](https://github.com/songoao25/wenyin-downloads) (★ 1 · ⬇ 51) — 本地脱敏软件：文档发给 AI 前先在设备上抹掉敏感信息（macOS/Android）。
 - [gitgit](https://github.com/songoao25/gitgit) — 像刷抖音一样竖刷 GitHub，一屏一个仓库 — gitgit.songsong.win。
 - [one-word-photo](https://github.com/songoao25/one-word-photo) — 一字照片体 Skill：日常照片配一个大字，任意语言。
-
-### 更多项目
-
-- [MacBook-Duo](https://github.com/songoao25/MacBook-Duo) (★ 3 · ⑂ 1 · ⬇ 38) — MacBook Duo / Hinge Glass source backup
-- [obsidian-knowledge-vault](https://github.com/songoao25/obsidian-knowledge-vault) (★ 1 · ⬇ 8) — Create a safe, automated starting point for a new Obsidian vault with selectable templates, schedules, and AI providers.
-- [chaoxing-course-material-downloader](https://github.com/songoao25/chaoxing-course-material-downloader) (★ 1 · ⬇ 7) — Cross-browser batch downloader for Chaoxing course materials and chapter attachments with preserved folder structure.
-- [macos-launchpad-organizer](https://github.com/songoao25/macos-launchpad-organizer) (★ 1 · ⬇ 3) — Codex planning and validation skill for native macOS Launchpad organization; no built-in database writer.
-- [dsh-pstack](https://github.com/songoao25/dsh-pstack) (⬇ 614) — pstack ported to DeepSeek Harness (DSH): rigor-first agent skills with a DSH adapter.
-- [clack-plus-releases](https://github.com/songoao25/clack-plus-releases) (⬇ 6) — Clack Plus - a macOS desktop cat that types along with you (installer downloads)
-- [dsh-model-sync](https://github.com/songoao25/dsh-model-sync) — DSH bundle plugin that keeps llm-pi-ai provider model lists in sync with upstream catalogs
-- [xray-nodes](https://github.com/songoao25/xray-nodes) — Self-hosted xray node deployment files (Dockerfile + entrypoint, env-driven config) for Render and Hubfly free tiers
-- [xray-nodes-pxxl](https://github.com/songoao25/xray-nodes-pxxl) — Node wrapper that downloads Xray-core at build time and runs VLESS+WS from env vars (for Pxxl free tier)
 <!-- projects:end -->
 
 作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可证。联系：[songsong.win](https://songsong.win) · eason@songsong.win
