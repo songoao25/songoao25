@@ -27,7 +27,8 @@ So far that adds up to **140 stars**, **25 forks** and **181,060 downloads** acr
 ### Products I run
 
 - **[Niannian](https://github.com/songoao25/niannian-releases)** — An AI roleplay writing tool that actually remembers: long-term memory, phone and desktop in sync, old conversations imported and turned into memory. Live at [nian.songsong.win](https://nian.songsong.win), with paying members.
-- **[Wenyin](https://github.com/songoao25/wenyin-downloads)** — Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI. `1 star · 51 downloads`
+- **[Wenyin](https://github.com/songoao25/wenyin-downloads)** — Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI. Live at [wenyin.songsong.win](https://wenyin.songsong.win). `1 star · 51 downloads`
+- **[Brick Index](https://brick.songsong.win)** — Campus information at Jiangxi Normal University was scattered everywhere, so I built one index for it — notices, services and a daily briefing, refreshed every day. Live at [brick.songsong.win](https://brick.songsong.win).
 - **[gitgit](https://github.com/songoao25/gitgit)** — Browsing GitHub felt like homework, so I made it swipeable: one repository per screen, like a short-video feed. Live at [gitgit.songsong.win](https://gitgit.songsong.win).
 - **[one-word-photo](https://github.com/songoao25/one-word-photo)** — One giant word over an everyday photo, and suddenly it means something. A small skill, in any language.
 <!-- projects:end -->
