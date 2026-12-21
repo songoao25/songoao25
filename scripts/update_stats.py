@@ -47,8 +47,11 @@ CURATED = [
          "An AI roleplay writing tool that actually remembers: long-term memory, phone and desktop in sync, old conversations imported and turned into memory. Live at [nian.songsong.win](https://nian.songsong.win), with paying members.",
          "AI 角色扮演创作工具，聊久了也记得住事，手机和电脑数据同步，旧对话能导入整理成记忆。已经上线 [nian.songsong.win](https://nian.songsong.win)，有人付费在用。"),
         ("wenyin-downloads", "Wenyin", "文隐",
-         "Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI.",
-         "律师手里的文档不能随便往网上传。文隐在设备本地把敏感信息抹掉，再分享给 AI，文件不出本机。"),
+         "Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI. Live at [wenyin.songsong.win](https://wenyin.songsong.win).",
+         "律师手里的文档不能随便往网上传。文隐在设备本地把敏感信息抹掉，再分享给 AI，文件不出本机。官网 [wenyin.songsong.win](https://wenyin.songsong.win)。"),
+        ("https://brick.songsong.win", "Brick Index", "红砖索引",
+         "Campus information at Jiangxi Normal University was scattered everywhere, so I built one index for it — notices, services and a daily briefing, refreshed every day. Live at [brick.songsong.win](https://brick.songsong.win).",
+         "江师大的校园信息散得到处都是，我做了一个索引站把它们收拢起来，通知、服务、每日简报都有，每天自动刷新。已上线 [brick.songsong.win](https://brick.songsong.win)。"),
         ("gitgit", "gitgit", "gitgit",
          "Browsing GitHub felt like homework, so I made it swipeable: one repository per screen, like a short-video feed. Live at [gitgit.songsong.win](https://gitgit.songsong.win).",
          "在 GitHub 上找项目像做作业，我把它做成了能竖刷的：一屏一个仓库，像刷短视频一样。已上线 [gitgit.songsong.win](https://gitgit.songsong.win)。"),
@@ -141,11 +144,14 @@ def projects_section(lang, repos_by_name, downloads_by_repo):
     for cat_en, cat_zh, projects in CURATED:
         lines += [f"### {cat_en if lang == 'en' else cat_zh}", ""]
         for repo_name, name_en, name_zh, desc_en, desc_zh in projects:
+            name = name_en if lang == "en" else name_zh
+            desc = desc_en if lang == "en" else desc_zh
+            if repo_name.startswith("http"):  # website-only main project, no public repo
+                lines.append(f"- **[{name}]({repo_name})** — {desc}")
+                continue
             repo = repos_by_name.get(repo_name)
             if repo is None:
                 raise RuntimeError(f"curated repo {repo_name} not found; refusing to overwrite")
-            name = name_en if lang == "en" else name_zh
-            desc = desc_en if lang == "en" else desc_zh
             lines.append(f"- **[{name}]({repo['html_url']})** — {desc}{numbers(repo, downloads_by_repo.get(repo_name, 0), lang)}")
         lines.append("")
     # Main projects only: nothing else is listed, however new it is.
