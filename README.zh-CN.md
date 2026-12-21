@@ -5,7 +5,7 @@
 你好，我是 Eason，在南昌读法学，以后想做律师。平时和 AI 工具打交道很多，碰到现成工具解决不了的问题，最后往往就自己动手做一个。有些做着做着被很多不认识的人用上了，这件事到现在想起来还有点意外。
 
 <!-- stats:start -->
-到现在为止，我的开源项目一共拿到 **140 个 star**、**25 个 fork**，被下载了 **181,060 次**。<sub>更新于 2026-12-21</sub>
+到现在为止，我的开源项目一共拿到 **141 个 star**、**25 个 fork**，被下载了 **181,060 次**。<sub>更新于 2026-12-21</sub>
 <!-- stats:end -->
 
 ## 代表作品
@@ -14,7 +14,7 @@
 ### 有人在用的工具
 
 - **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — 用 AI 写代码时，我一直不知道这一轮到底花了多少钱，就把模型、余额、峰谷价和会话花费放到了输入框下面。查不到就明说，绝不显示假数字。 `67 stars · 9 forks · 152,571 次下载`
-- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — ChatGPT Plus 买了却只能在官网用，太浪费。这个插件走 OpenAI 官方登录，把订阅接进 DeepSeek Harness，多个账号分别登录、互不干扰。 `59 stars · 15 forks · 27,762 次下载`
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — ChatGPT Plus 买了却只能在官网用，太浪费。这个插件走 OpenAI 官方登录，把订阅接进 DeepSeek Harness，多个账号分别登录、互不干扰。 `60 stars · 15 forks · 27,762 次下载`
 - **[songstack](https://github.com/songoao25/songstack)** — 我自己的 Agent Skill 集合，都是被真实问题逼出来的：IntentLoop 让 Agent 别把你的意思做偏，document-skill 让文档每次生成都长一个样。
 - **[apple-motion](https://github.com/songoao25/apple-motion)** — 把苹果 iOS/macOS 的动效 1:1 搬出来，三个弹簧，Web、Android、Windows、Flutter、React Native 都能用，还带一个 Skill 教 Agent 正确使用。
 
