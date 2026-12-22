@@ -5,7 +5,7 @@
 Hi, I'm Eason — a law student in Nanchang, China, on my way to becoming a lawyer. I spend a lot of time with AI tools, and whenever I hit a problem that no existing tool solves, I end up building one myself. Some of those tools are now used by people I will never meet, which still surprises me a little.
 
 <!-- stats:start -->
-So far that adds up to **141 stars**, **25 forks** and **181,060 downloads** across my open-source work. <sub>Updated 2026-12-21</sub>
+So far that adds up to **142 stars**, **25 forks** and **184,870 downloads** across my open-source work. <sub>Updated 2026-12-22</sub>
 <!-- stats:end -->
 
 ## Selected work
@@ -13,8 +13,8 @@ So far that adds up to **141 stars**, **25 forks** and **181,060 downloads** acr
 <!-- projects:start -->
 ### Tools other developers use
 
-- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — I could never tell what an AI coding session was costing me, so I put the model, balance, peak pricing and session spend right under the input box. It never shows a made-up number: if it can't check, it says so. `67 stars · 9 forks · 152,571 downloads`
-- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — I was paying for ChatGPT Plus but could only use it on the official site. This brings the subscription into DeepSeek Harness through OpenAI's official sign-in, with several accounts kept separate. `60 stars · 15 forks · 27,762 downloads`
+- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — I could never tell what an AI coding session was costing me, so I put the model, balance, peak pricing and session spend right under the input box. It never shows a made-up number: if it can't check, it says so. `67 stars · 9 forks · 156,077 downloads`
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — I was paying for ChatGPT Plus but could only use it on the official site. This brings the subscription into DeepSeek Harness through OpenAI's official sign-in, with several accounts kept separate. `61 stars · 15 forks · 28,062 downloads`
 - **[songstack](https://github.com/songoao25/songstack)** — My own collection of agent skills, built from problems I kept hitting: IntentLoop keeps an agent faithful to what you actually asked, document-skill stops documents from coming out different every time.
 - **[apple-motion](https://github.com/songoao25/apple-motion)** — Apple's iOS/macOS motion, ported 1:1 as three springs you can drop into web, Android, Windows, Flutter or React Native, plus a skill so agents use it properly.
 
