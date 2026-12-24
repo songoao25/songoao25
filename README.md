@@ -43,4 +43,4 @@ So far that adds up to **152 stars**, **28 forks** and **192,360 downloads** acr
 
 [songsong.win](https://songsong.win) · eason@songsong.win
 
-<sub>All my open-source projects use [MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc).</sub>
+<sub>Most of my own projects use [MITNC-1.0](https://github.com/the-shop/mitnc): MIT-style terms for everyone except Anthropic, PBC. Each repo's LICENSE file is authoritative.</sub>

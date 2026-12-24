@@ -43,4 +43,4 @@
 
 [songsong.win](https://songsong.win) · eason@songsong.win
 
-<sub>作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可证。</sub>
+<sub>我自己的项目大多采用 [MITNC-1.0](https://github.com/the-shop/mitnc)：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。各仓库的 LICENSE 文件为准。</sub>
