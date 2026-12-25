@@ -9,7 +9,7 @@
 - Any API failure aborts the whole run; partial stats are never written.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 
 USER = "songoao25"
@@ -66,7 +66,8 @@ CURATED_REPOS = {p[0] for _, _, ps in CURATED for p in ps}
 EXCLUDED_REPOS = {"xray-nodes", "xray-nodes-pxxl", "shadowrocket"}
 # npm package that belongs to a repo (same name unless listed here)
 NPM_FOR_REPO = {"dsh-bottom-info-bar": "dsh-bottom-info-bar",
-                "dsh-chatgpt-sub": "dsh-chatgpt-sub"}
+                "dsh-chatgpt-sub": "dsh-chatgpt-sub",
+                "gitgit": "dsh-gitgit"}
 
 
 def get(url, token=None):
@@ -115,14 +116,24 @@ def npm_downloads_by_package():
     packages = sorted({o["package"]["name"] for o in found["objects"]})
     if not packages:
         raise RuntimeError("npm search returned no packages; refusing to overwrite stats")
-    year = datetime.now(timezone.utc).year
+    today = datetime.now(timezone.utc).date()
     by_pkg = {}
     for pkg in packages:
         quoted = urllib.parse.quote(pkg, safe="")
-        # Yearly chunks: the point API caps long ranges, chunking keeps the true cumulative total.
-        by_pkg[pkg] = sum(
-            get(f"https://api.npmjs.org/downloads/point/{y}-01-01:{y}-12-31/{quoted}")["downloads"]
-            for y in range(2015, year + 1))
+        metadata = get(f"https://registry.npmjs.org/{quoted}")
+        # npm can return 404 for dates before a new package exists.
+        # Use its registry creation date, not the latest version's release date.
+        created = date.fromisoformat(metadata["time"]["created"][:10])
+        if created > today:
+            raise RuntimeError(f"npm package {pkg} has a future creation date")
+        start = max(date(2015, 1, 1), created)
+        total = 0
+        # Yearly chunks preserve cumulative downloads without exceeding API range limits.
+        while start <= today:
+            end = min(date(start.year, 12, 31), today)
+            total += get(f"https://api.npmjs.org/downloads/point/{start}:{end}/{quoted}")["downloads"]
+            start = end + timedelta(days=1)
+        by_pkg[pkg] = total
     return by_pkg
 
 
