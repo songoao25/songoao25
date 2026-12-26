@@ -5,7 +5,7 @@
 你好，我是 Eason，在南昌读法学，以后想做律师。平时和 AI 工具打交道很多，碰到现成工具解决不了的问题，最后往往就自己动手做一个。有些做着做着被很多不认识的人用上了，这件事到现在想起来还有点意外。
 
 <!-- stats:start -->
-到现在为止，我的开源项目一共拿到 **152 个 star**、**28 个 fork**，被下载了 **192,360 次**。<sub>更新于 2026-12-24</sub>
+到现在为止，我的开源项目一共拿到 **160 个 star**、**30 个 fork**，被下载了 **203,703 次**。<sub>更新于 2026-12-26</sub>
 <!-- stats:end -->
 
 ## 代表作品
@@ -13,8 +13,8 @@
 <!-- projects:start -->
 ### 有人在用的工具
 
-- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — 用 AI 写代码时，我一直不知道这一轮到底花了多少钱，就把模型、余额、峰谷价和会话花费放到了输入框下面。查不到就明说，绝不显示假数字。 `68 stars · 9 forks · 162,971 次下载`
-- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — ChatGPT Plus 买了却只能在官网用，太浪费。这个插件走 OpenAI 官方登录，把订阅接进 DeepSeek Harness，多个账号分别登录、互不干扰。 `61 stars · 15 forks · 28,629 次下载`
+- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — 用 AI 写代码时，我一直不知道这一轮到底花了多少钱，就把模型、余额、峰谷价和会话花费放到了输入框下面。查不到就明说，绝不显示假数字。 `68 stars · 9 forks · 173,324 次下载`
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — ChatGPT Plus 买了却只能在官网用，太浪费。这个插件走 OpenAI 官方登录，把订阅接进 DeepSeek Harness，多个账号分别登录、互不干扰。 `61 stars · 15 forks · 29,266 次下载`
 - **[songstack](https://github.com/songoao25/songstack)** — 我自己的 Agent Skill 集合，都是被真实问题逼出来的：IntentLoop 让 Agent 别把你的意思做偏，document-skill 让文档每次生成都长一个样。
 - **[apple-motion](https://github.com/songoao25/apple-motion)** — 把苹果 iOS/macOS 的动效 1:1 搬出来，三个弹簧，Web、Android、Windows、Flutter、React Native 都能用，还带一个 Skill 教 Agent 正确使用。
 
@@ -27,9 +27,9 @@
 ### 我在运营的产品
 
 - **[念念](https://github.com/songoao25/niannian-releases)** — AI 角色扮演创作工具，聊久了也记得住事，手机和电脑数据同步，旧对话能导入整理成记忆。已经上线 [nian.songsong.win](https://nian.songsong.win)，有人付费在用。
-- **[文隐](https://github.com/songoao25/wenyin-downloads)** — 律师手里的文档不能随便往网上传。文隐在设备本地把敏感信息抹掉，再分享给 AI，文件不出本机。官网 [wenyin.songsong.win](https://wenyin.songsong.win)。 `1 star · 51 次下载`
+- **[文隐](https://github.com/songoao25/wenyin-downloads)** — 律师手里的文档不能随便往网上传。文隐在设备本地把敏感信息抹掉，再分享给 AI，文件不出本机。官网 [wenyin.songsong.win](https://wenyin.songsong.win)。 `1 star · 52 次下载`
 - **[红砖索引](https://brick.songsong.win)** — 江师大的校园信息散得到处都是，我做了一个索引站把它们收拢起来，通知、服务、每日简报都有，每天自动刷新。已上线 [brick.songsong.win](https://brick.songsong.win)。
-- **[gitgit](https://github.com/songoao25/gitgit)** — 我发起并上线了 gitgit，把 GitHub 项目发现设计成一屏一个仓库、像刷短视频一样的体验。作为原作者与维护者，我负责产品设计、协调 AI 开发，并根据真实用户反馈持续迭代。官网 [gitgit.songsong.win](https://gitgit.songsong.win)。 `8 stars · 3 forks`
+- **[gitgit](https://github.com/songoao25/gitgit)** — 我发起并上线了 gitgit，把 GitHub 项目发现设计成一屏一个仓库、像刷短视频一样的体验。作为原作者与维护者，我负责产品设计、协调 AI 开发，并根据真实用户反馈持续迭代。官网 [gitgit.songsong.win](https://gitgit.songsong.win)。 `16 stars · 5 forks · 334 次下载`
 - **[one-word-photo](https://github.com/songoao25/one-word-photo)** — 日常照片配一个大字，突然就有了分量。一个小 Skill，任意语言都能用。
 <!-- projects:end -->
 
