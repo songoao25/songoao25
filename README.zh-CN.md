@@ -29,7 +29,7 @@
 - **[念念](https://github.com/songoao25/niannian-releases)** — AI 角色扮演创作工具，聊久了也记得住事，手机和电脑数据同步，旧对话能导入整理成记忆。已经上线 [nian.songsong.win](https://nian.songsong.win)，有人付费在用。
 - **[文隐](https://github.com/songoao25/wenyin-downloads)** — 律师手里的文档不能随便往网上传。文隐在设备本地把敏感信息抹掉，再分享给 AI，文件不出本机。官网 [wenyin.songsong.win](https://wenyin.songsong.win)。 `1 star · 51 次下载`
 - **[红砖索引](https://brick.songsong.win)** — 江师大的校园信息散得到处都是，我做了一个索引站把它们收拢起来，通知、服务、每日简报都有，每天自动刷新。已上线 [brick.songsong.win](https://brick.songsong.win)。
-- **[gitgit](https://github.com/songoao25/gitgit)** — 在 GitHub 上找项目像做作业，我把它做成了能竖刷的：一屏一个仓库，像刷短视频一样。已上线 [gitgit.songsong.win](https://gitgit.songsong.win)。 `8 stars · 3 forks`
+- **[gitgit](https://github.com/songoao25/gitgit)** — 我发起并上线了 gitgit，把 GitHub 项目发现设计成一屏一个仓库、像刷短视频一样的体验。作为原作者与维护者，我负责产品设计、协调 AI 开发，并根据真实用户反馈持续迭代。官网 [gitgit.songsong.win](https://gitgit.songsong.win)。 `8 stars · 3 forks`
 - **[one-word-photo](https://github.com/songoao25/one-word-photo)** — 日常照片配一个大字，突然就有了分量。一个小 Skill，任意语言都能用。
 <!-- projects:end -->
 
