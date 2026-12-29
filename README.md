@@ -5,7 +5,7 @@
 Hi, I'm Eason — a law student in Nanchang, China, on my way to becoming a lawyer. I spend a lot of time with AI tools, and whenever I hit a problem that no existing tool solves, I end up building one myself. Some of those tools are now used by people I will never meet, which still surprises me a little.
 
 <!-- stats:start -->
-So far that adds up to **164 stars**, **30 forks** and **215,554 downloads** across my open-source work. <sub>Updated 2026-12-28</sub>
+So far that adds up to **164 stars**, **31 forks** and **220,486 downloads** across my open-source work. <sub>Updated 2026-12-29</sub>
 <!-- stats:end -->
 
 ## Selected work
@@ -13,8 +13,8 @@ So far that adds up to **164 stars**, **30 forks** and **215,554 downloads** acr
 <!-- projects:start -->
 ### Tools other developers use
 
-- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — I could never tell what an AI coding session was costing me, so I put the model, balance, peak pricing and session spend right under the input box. It never shows a made-up number: if it can't check, it says so. `68 stars · 9 forks · 183,457 downloads`
-- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — I was paying for ChatGPT Plus but could only use it on the official site. This brings the subscription into DeepSeek Harness through OpenAI's official sign-in, with several accounts kept separate. `62 stars · 15 forks · 30,180 downloads`
+- **[dsh-bottom-info-bar](https://github.com/songoao25/dsh-bottom-info-bar)** — I could never tell what an AI coding session was costing me, so I put the model, balance, peak pricing and session spend right under the input box. It never shows a made-up number: if it can't check, it says so. `68 stars · 9 forks · 187,698 downloads`
+- **[dsh-chatgpt-sub](https://github.com/songoao25/dsh-chatgpt-sub)** — I was paying for ChatGPT Plus but could only use it on the official site. This brings the subscription into DeepSeek Harness through OpenAI's official sign-in, with several accounts kept separate. `62 stars · 16 forks · 30,827 downloads`
 - **[songstack](https://github.com/songoao25/songstack)** — My own collection of agent skills, built from problems I kept hitting: IntentLoop keeps an agent faithful to what you actually asked, document-skill stops documents from coming out different every time.
 - **[apple-motion](https://github.com/songoao25/apple-motion)** — Apple's iOS/macOS motion, ported 1:1 as three springs you can drop into web, Android, Windows, Flutter or React Native, plus a skill so agents use it properly.
 
@@ -29,7 +29,7 @@ So far that adds up to **164 stars**, **30 forks** and **215,554 downloads** acr
 - **[Niannian](https://github.com/songoao25/niannian-releases)** — An AI roleplay writing tool that actually remembers: long-term memory, phone and desktop in sync, old conversations imported and turned into memory. Live at [nian.songsong.win](https://nian.songsong.win), with paying members.
 - **[Wenyin](https://github.com/songoao25/wenyin-downloads)** — Lawyers handle documents they can't just upload somewhere. Wenyin redacts sensitive information on the device itself, before anything is shared with AI. Live at [wenyin.songsong.win](https://wenyin.songsong.win). `1 star · 52 downloads`
 - **[Brick Index](https://brick.songsong.win)** — Campus information at Jiangxi Normal University was scattered everywhere, so I built one index for it — notices, services and a daily briefing, refreshed every day. Live at [brick.songsong.win](https://brick.songsong.win).
-- **[gitgit](https://github.com/songoao25/gitgit)** — I created gitgit to make discovering GitHub projects feel like swiping through a short-video feed. As its creator and maintainer, I lead product design, coordinate AI-assisted development, and iterate on feedback from real users. Official site: [gitgit.songsong.win](https://gitgit.songsong.win). `19 stars · 5 forks · 1,128 downloads`
+- **[gitgit](https://github.com/songoao25/gitgit)** — I created gitgit to make discovering GitHub projects feel like swiping through a short-video feed. As its creator and maintainer, I lead product design, coordinate AI-assisted development, and iterate on feedback from real users. Official site: [gitgit.songsong.win](https://gitgit.songsong.win). `19 stars · 5 forks · 1,171 downloads`
 - **[one-word-photo](https://github.com/songoao25/one-word-photo)** — One giant word over an everyday photo, and suddenly it means something. A small skill, in any language.
 <!-- projects:end -->
 
